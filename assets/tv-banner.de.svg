@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 520" width="1280" height="520" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="TCL Update Research — ein Smart-TV mit einer System-Update-Meldung">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1017"/>
+      <stop offset="1" stop-color="#070a0f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.12" r="0.7">
+      <stop offset="0" stop-color="#e2231a" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#e2231a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1420"/>
+      <stop offset="1" stop-color="#0a0f18"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff5a52"/>
+      <stop offset="1" stop-color="#e2231a"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1280" height="520" rx="24" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="520" rx="24" fill="url(#glow)"/>
+
+  <!-- playful sparkles -->
+  <g fill="#ffffff" opacity="0.5">
+    <circle cx="1120" cy="70" r="3"/><circle cx="1180" cy="130" r="2"/><circle cx="1060" cy="150" r="2"/>
+  </g>
+  <g fill="#e2231a" opacity="0.7">
+    <circle cx="1150" cy="95" r="4"/><circle cx="1210" cy="190" r="3"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.35">
+    <path d="M1095 215 l0 18 M1086 224 l18 0"/>
+    <path d="M1235 90 l0 14 M1228 97 l14 0"/>
+  </g>
+
+  <!-- TV -->
+  <g>
+    <!-- stand -->
+    <path d="M430 462 L512 462 L540 500 L402 500 Z" fill="#11161f"/>
+    <rect x="372" y="498" width="198" height="12" rx="6" fill="#161c27"/>
+    <!-- bezel -->
+    <rect x="86" y="62" width="770" height="398" rx="22" fill="#05070b" stroke="#1d2432" stroke-width="2"/>
+    <rect x="86" y="62" width="770" height="398" rx="22" fill="none" stroke="#e2231a" stroke-opacity="0.22" stroke-width="2"/>
+    <!-- screen -->
+    <rect x="106" y="82" width="730" height="358" rx="12" fill="url(#screen)"/>
+
+    <!-- status pill -->
+    <g>
+      <rect x="140" y="112" width="206" height="36" rx="18" fill="#161c27"/>
+      <circle cx="162" cy="130" r="5" fill="#e2231a"/>
+      <text x="178" y="135" fill="#c7cdd6" font-size="15" font-weight="700" letter-spacing="2">SYSTEM UPDATE</text>
+    </g>
+
+    <!-- title -->
+    <text x="140" y="212" fill="#ffffff" font-size="46" font-weight="800">TCL Update Research</text>
+    <text x="142" y="246" fill="#8b93a1" font-size="19">Ein signiertes OTA installieren &#8212; ohne USB-Stick.</text>
+
+    <!-- update card -->
+    <rect x="140" y="272" width="562" height="118" rx="14" fill="#11161f" stroke="#222a38" stroke-width="1.5"/>
+    <text x="164" y="306" fill="#d7dce4" font-size="15" font-weight="600">Lokales Update &#183; Paket wird gepr&#252;ft</text>
+    <text x="678" y="306" fill="#e2231a" font-size="14" font-weight="700" text-anchor="end">50%</text>
+    <rect x="164" y="320" width="514" height="12" rx="6" fill="#222a38"/>
+    <rect x="164" y="320" width="257" height="12" rx="6" fill="url(#bar)"/>
+    <text x="164" y="362" fill="#6f7888" font-size="14" font-style="italic">Kein Stick, kein Serverschl&#252;ssel &#8212; mal sehen, wie weit wir kommen.</text>
+
+    <!-- smart-tv app tiles -->
+    <g>
+      <rect x="140" y="406" width="60" height="22" rx="6" fill="#5f1f23"/>
+      <rect x="210" y="406" width="60" height="22" rx="6" fill="#1e3a5f"/>
+      <rect x="280" y="406" width="60" height="22" rx="6" fill="#1f5f3a"/>
+      <rect x="350" y="406" width="60" height="22" rx="6" fill="#5f4a1f"/>
+      <rect x="420" y="406" width="60" height="22" rx="6" fill="#2a3342"/>
+    </g>
+
+    <!-- power LED -->
+    <circle cx="471" cy="452" r="3.5" fill="#22c55e"/>
+  </g>
+
+  <!-- remote control -->
+  <g>
+    <rect x="936" y="150" width="96" height="258" rx="26" fill="#11161f" stroke="#222a38" stroke-width="2"/>
+    <circle cx="984" cy="182" r="6" fill="#e2231a"/>
+    <circle cx="984" cy="258" r="36" fill="#161c27"/>
+    <circle cx="984" cy="258" r="13" fill="#2a3342"/>
+    <g fill="#3a4454">
+      <path d="M984 232 l6 9 l-12 0 Z"/>
+      <path d="M984 284 l6 -9 l-12 0 Z"/>
+      <path d="M958 258 l9 6 l0 -12 Z"/>
+      <path d="M1010 258 l-9 6 l0 -12 Z"/>
+    </g>
+    <rect x="960" y="322" width="22" height="22" rx="6" fill="#161c27"/>
+    <rect x="986" y="322" width="22" height="22" rx="6" fill="#161c27"/>
+    <rect x="960" y="356" width="48" height="16" rx="8" fill="#161c27"/>
+  </g>
+
+  <!-- playful firmware chip -->
+  <g transform="rotate(-12 1120 350)">
+    <rect x="1078" y="326" width="86" height="48" rx="10" fill="#161c27" stroke="#e2231a" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="1121" y="356" fill="#ff5a52" font-size="18" font-weight="800" text-anchor="middle">fw</text>
+    <g stroke="#e2231a" stroke-opacity="0.5" stroke-width="2">
+      <path d="M1078 340 l-8 0 M1078 356 l-8 0 M1164 340 l8 0 M1164 356 l8 0"/>
+    </g>
+  </g>
+</svg>

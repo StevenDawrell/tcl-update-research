@@ -1,3 +1,5 @@
+<p align="center"><img src="../../assets/header.svg" alt="TCL Update Research" width="100%"></p>
+
 # Technical Overview — Installing a Signed Update Without a USB Stick
 
 **Target device class:** TCL Google TV, Realtek RTD platform (tested: G10 / 55C655,

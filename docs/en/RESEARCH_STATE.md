@@ -1,3 +1,5 @@
+<p align="center"><img src="../../assets/header.svg" alt="TCL Update Research" width="100%"></p>
+
 # Research State — Complete Findings Catalogue
 
 *English synthesis. Full German record: [../RECHERCHE_STAND.md](../RECHERCHE_STAND.md).*

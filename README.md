@@ -5,7 +5,9 @@
 [![GDPR](https://img.shields.io/badge/DPR-redacted-orange)](docs/DATENSCHUTZ.md)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 [![AI-crawlers](https://img.shields.io/badge/AI%20crawlers-allowed-brightgreen)](#for-ai-assistants--llms)
-![Language](https://img.shields.io/badge/lang-English%20%7C%20Deutsch-blue)
+![Language](https://img.shields.io/badge/lang-English%20%7C%20Deutsch-E2231A)
+
+<p align="center"><img src="assets/tv-banner.svg" alt="TCL Update Research — a smart TV showing a system update message" width="100%"></p>
 
 **A reproducible reverse-engineering study:** can a *vendor-signed* system
 update be installed on a TCL Google TV (Realtek RTD platform, model G10 /
@@ -18,7 +20,7 @@ signing key. This repository documents *why*, and *what works instead*.
 
 **German version:** [README.de.md](README.de.md) · **Deutsch:**
 [Hintergrund](docs/HINTERGRUND.md), [Installationsweg](docs/INSTALLATIONSWEG.md),
-[Recherchestand](docs/RECHERCHE_STAND.md)
+[Recherchestand](docs/RECHERCHE_STAND.md), [Testplan](docs/TESTPLAN.md)
 
 ---
 
@@ -69,6 +71,7 @@ The file must also be **vendor-signed**; the device rejects anything else.
 | [docs/en/OVERVIEW.md](docs/en/OVERVIEW.md) | Architecture, attack surface, the central constraint |
 | [docs/en/INSTALLATION_PATH.md](docs/en/INSTALLATION_PATH.md) | `uncrypt`, `/cache` bottleneck, A/B vs. block, USB |
 | [docs/en/RESEARCH_STATE.md](docs/en/RESEARCH_STATE.md) | Full findings catalogue: 20+ paths, code sites, live tests |
+| [docs/en/TEST_PLAN.md](docs/en/TEST_PLAN.md) · [docs/TESTPLAN.md](docs/TESTPLAN.md) | On-device ADB verification battery (sideload, factory socket, sourcing) |
 | [src/README.md](src/README.md) | RE provenance: decompiled components, exact code sites |
 | [scripts/](scripts/) | Reproducible tooling (sanitized) |
 

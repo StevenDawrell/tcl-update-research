@@ -1,4 +1,6 @@
-﻿# Hintergrund: Technische Grundlagen
+﻿<p align="center"><img src="../assets/header.svg" alt="TCL Update Research" width="100%"></p>
+
+# Hintergrund: Technische Grundlagen
 
 Diese Datei erklärt, wie das Werkzeug arbeitet und warum die einzelnen Schritte
 notwendig sind. Sie richtet sich an Mitwirkende und an Anwender, die verstehen

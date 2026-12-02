@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 132" width="1280" height="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="TCL Update Research">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0c1017"/>
+      <stop offset="1" stop-color="#0a0f18"/>
+    </linearGradient>
+    <linearGradient id="hline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e2231a"/>
+      <stop offset="1" stop-color="#ff5a52" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1280" height="132" rx="16" fill="url(#hbg)"/>
+
+  <!-- mini TV glyph -->
+  <g>
+    <rect x="40" y="34" width="86" height="56" rx="8" fill="#05070b" stroke="#1d2432" stroke-width="2"/>
+    <rect x="48" y="42" width="70" height="40" rx="4" fill="#0d1420"/>
+    <circle cx="57" cy="52" r="3" fill="#e2231a"/>
+    <rect x="55" y="62" width="40" height="5" rx="2.5" fill="#222a38"/>
+    <rect x="55" y="62" width="20" height="5" rx="2.5" fill="#e2231a"/>
+    <path d="M70 90 L96 90 L104 104 L62 104 Z" fill="#11161f"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="150" y="62" fill="#ffffff" font-size="30" font-weight="800">TCL Update Research</text>
+  <text x="152" y="92" fill="#8b93a1" font-size="15">Signed OTA without USB media &#183; Realtek RTD &#183; G10 / 55C655</text>
+
+  <!-- sparkles -->
+  <g fill="#e2231a" opacity="0.8"><circle cx="1180" cy="40" r="4"/><circle cx="1224" cy="74" r="3"/></g>
+  <g fill="#ffffff" opacity="0.5"><circle cx="1150" cy="70" r="2"/><circle cx="1210" cy="46" r="2"/></g>
+
+  <rect x="40" y="116" width="1200" height="4" rx="2" fill="url(#hline)"/>
+</svg>

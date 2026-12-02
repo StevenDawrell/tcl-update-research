@@ -1,4 +1,6 @@
-﻿# Sprachen
+﻿<p align="center"><img src="../assets/header.svg" alt="TCL Update Research" width="100%"></p>
+
+# Sprachen
 
 Die Oberfläche ist in 26 Sprachen verfügbar. Englisch ist die Basissprache.
 

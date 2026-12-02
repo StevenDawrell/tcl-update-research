@@ -1,3 +1,5 @@
+<p align="center"><img src="../../assets/header.svg" alt="TCL Update Research" width="100%"></p>
+
 # Installation Path — Deep Dive
 
 ## Summary

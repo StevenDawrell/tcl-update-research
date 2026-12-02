@@ -1,4 +1,6 @@
-﻿# Recherchestand 2026-11-11: ohne USB-Stick installieren
+﻿<p align="center"><img src="../assets/header.svg" alt="TCL Update Research" width="100%"></p>
+
+# Recherchestand 2026-11-11: ohne USB-Stick installieren
 
 Ergänzung zu [INSTALLATIONSWEG.md](INSTALLATIONSWEG.md). Diese Datei hält fest, was
 zusätzlich geprüft wurde (Reverse-Engineering von `ttvs.apk` **und** der

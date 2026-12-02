@@ -4,6 +4,8 @@
 [![DSGVO](https://img.shields.io/badge/DPR-redacted-orange)](docs/DATENSCHUTZ.md)
 [![Lizenz](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
+<p align="center"><img src="assets/tv-banner.de.svg" alt="TCL Update Research — ein Smart-TV mit einer System-Update-Meldung" width="100%"></p>
+
 **Englische Hauptfassung:** [README.md](README.md) — diese Datei ist die deutsche
 Kurzfassung.
 
@@ -61,7 +63,8 @@ Die Datei muss zudem **signiert** sein (Herstellerschlüssel).
   [RESEARCH_STATE.md](docs/en/RESEARCH_STATE.md)
 - Deutsch: [docs/HINTERGRUND.md](docs/HINTERGRUND.md),
   [docs/INSTALLATIONSWEG.md](docs/INSTALLATIONSWEG.md),
-  [docs/RECHERCHE_STAND.md](docs/RECHERCHE_STAND.md)
+  [docs/RECHERCHE_STAND.md](docs/RECHERCHE_STAND.md),
+  [docs/TESTPLAN.md](docs/TESTPLAN.md)
 - RE-Herkunft: [src/README.md](src/README.md) · Werkzeuge: [scripts/](scripts/)
 
 ## Ethik

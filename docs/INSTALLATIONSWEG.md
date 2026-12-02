@@ -1,4 +1,6 @@
-﻿# Installationsweg: Analyse
+﻿<p align="center"><img src="../assets/header.svg" alt="TCL Update Research" width="100%"></p>
+
+# Installationsweg: Analyse
 
 > **Status 2026-11-11:** Ergänzt durch [RECHERCHE_STAND.md](RECHERCHE_STAND.md)
 > (Factory-App, Identitäts-Provider, Test-Endpunkt, Paketformate, Gesamtbewertung).
