@@ -137,3 +137,85 @@ The static conclusion and the live conclusion agree. The remaining routes are th
 ones the [README](../../README.md#the-verdict) names: a **USB block medium**, a
 **service PIN**, the **A/B package** (if sourced), or simply **waiting** for the
 rollout. Not because the investigation stopped — because the locks hold.
+
+---
+
+# Field Log II — the API deep-dive & an honest re-audit (6 Dec 2026)
+
+> Prompted by a fair challenge: *which conclusions were only assumed from the
+> documentation, never tested here?* This session re-tested the load-bearing
+> assumptions live on the device, and pushed the "query another region's server"
+> idea as far as it can go. Device identifiers, app keys and tokens are redacted.
+
+## Assumptions re-tested live — all confirmed
+
+| Claim (previously doc-sourced) | Live result (6 Dec) |
+|---|---|
+| Shell cannot set the update test-properties | `setprop persist.tcl.update.testCliType …` → `Failed to set property` |
+| Shell cannot set the cleartext test flag | `setprop persist.system.update.test.flag true` → `Failed to set property` |
+| `/data/fota` is vendor-only | `drwxrwx--- system system`; shell `touch` → `Permission denied` |
+| `clientType` is read-only | `setprop ro.product.clientType …` → `Failed to set property` |
+| Shell context is unprivileged | `u:r:shell:s0`, SELinux **Enforcing** |
+
+So these are no longer assumptions: they are measured.
+
+## Breaking into the update API (new ground)
+
+The earlier research only ever hit a blanket `403` from the upgrade servers and
+attributed it to a TLS-client-fingerprint filter. That was correct — and it is
+**bypassable from a PC**:
+
+- A TLS-impersonating client (curl's browser-fingerprint mode) gets **past the
+  `403`** to the real application gateway.
+- The app's request signature (`XTCL-HMAC-SHA256` over method, path, query,
+  signed headers and body hash, keyed with the app secret) was **reproduced and
+  accepted** — the gateway returns application-level errors, not auth errors.
+- The app obfuscates sensitive fields in its own logs with a reversible
+  running-XOR (seed `0x12`, `out[i] = out[i-1] XOR in[i]`, then `\n`/`\` escaped
+  to words). Inverting it recovered the **exact request** the device sends:
+  a **POST with a JSON body** (`upgradeIncrRequest { app, parameter { client },
+  upmptype }`) — not the flat GET the old notes assumed — carrying the device's
+  region (a single EU country), `systemver`, `devmodel` (= the clientType),
+  and app/version fields.
+
+## The wall: a gateway `RequestId`
+
+Every hand-built request is rejected with
+`{"error":{"code":"111007","info":"request parameter error:RequestId is nil"}}`.
+`RequestId` is **not** a literal anywhere in the app, not the body's `callid`,
+not a header we could name. The real client reaches the gateway through TCL's
+**GTS / HTTP-DNS layer** (`HttpDnsInterceptor` → a `GtsConfigBean` that resolves
+an `accessDomain` and injects server-provided `httpDNSNeedHeaders` and `g-*`
+headers). That GTS client is obfuscated down to bean classes in this decompile —
+not reconstructable here — so the `RequestId` it carries could not be replayed.
+
+## The resolution — a built-in override, locked away
+
+Reconstructing GTS turned out to be unnecessary to *answer the question*. The
+app (`g9/b0.java`) ships explicit **test overrides**:
+
+```
+persist.tcl.update.testDebug    → full HTTP wire logging (would print RequestId)
+persist.tcl.update.testCliType  → overrides clientType  ⇒ on-device zone spoof
+persist.tcl.update.testDnum     → overrides the device number
+persist.tcl.update.testVersion  → overrides the reported version
+persist.tcl.update.testPid      → overrides the project id
+```
+
+This is exactly the "pretend to be an Asian/US unit and ask that region's
+server" lever — built by the vendor, legitimate, and it would make the TV itself
+issue the cross-region query with its real GTS/RequestId machinery (and, via
+`testDebug`, log the whole thing). But all five are `persist.tcl.update.*`
+properties, and (as measured above) the shell cannot set them: `Failed to set
+property` under an enforcing `u:r:shell:s0` context. Setting them needs system
+UID or root, which the locked, verified-boot device denies.
+
+## Honest status of "do US / CN offer an update?"
+
+**Undetermined from here — not "no".** The device is pinned to its home region by
+a read-only `clientType`; the override that would re-point it is a system-only
+property we cannot set; and the foreign gateways cannot be queried from outside
+without replaying the GTS-layer `RequestId`. Answering it for real needs either
+root or the vendor's test switch. What *is* firmly established: the home-region
+server returns no offer for this device, and the signature/transport/storage
+gates documented elsewhere all hold.

@@ -3,6 +3,31 @@
 All notable changes to this investigation. Format based on
 [Keep a Changelog](https://keepachangelog.com/); dates are CET.
 
+## 2026-12-06 — API deep-dive & honest re-audit
+
+### Verified live (previously assumed from docs)
+- Shell cannot set `persist.tcl.update.*` or `persist.system.update.test.flag`
+  (`Failed to set property`, context `u:r:shell:s0`, SELinux enforcing).
+- `/data/fota` is `system`-only (`Permission denied`); `clientType` is read-only.
+
+### New ground
+- The upgrade servers' blanket `403` is a TLS-fingerprint filter and is
+  **bypassable** with a browser-fingerprint-impersonating client; the app's
+  `XTCL-HMAC-SHA256` signature was reproduced and accepted.
+- The app's log obfuscation (reversible running-XOR, seed `0x12`) was cracked;
+  the **real request is a POST JSON body** (`upgradeIncrRequest`), not a flat GET.
+- Hand-built requests are blocked by a gateway `RequestId` injected by TCL's
+  obfuscated **GTS / HTTP-DNS** layer (not reconstructable from the decompile).
+- Found built-in vendor overrides in `g9/b0.java` —
+  `persist.tcl.update.testCliType` (on-device zone/clientType spoof), `testDnum`,
+  `testVersion`, `testPid`, `testDebug` (full wire logging) — **all system-only
+  properties the shell cannot set.** The zone-spoof is a real, locked-away feature.
+
+### Result
+- "Do US/CN servers offer an update?" is **undetermined from here, not 'no'** —
+  it needs root or the vendor test switch. Full write-up: Field Log II
+  ([EN](docs/en/FIELD_LOG.md) · [DE](docs/FELDPROTOKOLL.md)).
+
 ## 2026-12-02 — Live session & case file redesign
 
 ### Added

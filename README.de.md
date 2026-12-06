@@ -118,7 +118,7 @@ einen Bypass zu finden, ist die Sicherheit, die *gelingt*.
 | [docs/HINTERGRUND.md](docs/HINTERGRUND.md) | Wie das Werkzeug arbeitet, die technischen Grundlagen |
 | [docs/INSTALLATIONSWEG.md](docs/INSTALLATIONSWEG.md) | `uncrypt`, der `/cache`-Engpass, A/B vs. Block, der USB-Weg |
 | [docs/RECHERCHE_STAND.md](docs/RECHERCHE_STAND.md) | Der vollständige Befundkatalog: jeder Weg, jede Code-Stelle, jeder Live-Test |
-| [docs/FELDPROTOKOLL.md](docs/FELDPROTOKOLL.md) | **Die Live-Sitzung (2.12.2026):** was getippt wurde, was der TV tat, Spur für Spur |
+| [docs/FELDPROTOKOLL.md](docs/FELDPROTOKOLL.md) | **Die Live-Sitzungen:** (I, 2.12.) Spur für Spur am Gerät; (II, 6.12.) API-Tiefbohrung, Log-Deobfuskation und ehrliche Nachprüfung jeder aus der Doku übernommenen Annahme |
 | [docs/TESTPLAN.md](docs/TESTPLAN.md) | Die Geräte-Testbatterie, die das Feldprotokoll abarbeitet |
 | [src/README.md](src/README.md) | RE-Herkunft: dekompilierte Komponenten, exakte Code-Stellen |
 | [scripts/](scripts/) | Reproduzierbare, bereinigte Werkzeuge |

@@ -115,7 +115,7 @@ sandbox do exactly their job. The "failure" to find a bypass is the security
 | [docs/en/OVERVIEW.md](docs/en/OVERVIEW.md) | Architecture, attack surface, the central constraint |
 | [docs/en/INSTALLATION_PATH.md](docs/en/INSTALLATION_PATH.md) | `uncrypt`, the `/cache` bottleneck, A/B vs. block, the USB path |
 | [docs/en/RESEARCH_STATE.md](docs/en/RESEARCH_STATE.md) | The full findings catalogue: every path, code site and live test |
-| [docs/en/FIELD_LOG.md](docs/en/FIELD_LOG.md) | **The live session (2 Dec 2026):** what we typed, what the TV did, lead by lead |
+| [docs/en/FIELD_LOG.md](docs/en/FIELD_LOG.md) | **The live sessions:** (I, 2 Dec) lead-by-lead on-device; (II, 6 Dec) API deep-dive, log-deobfuscation, and the honest re-audit of every doc-sourced assumption |
 | [docs/en/TEST_PLAN.md](docs/en/TEST_PLAN.md) | The on-device verification battery that the field log executes |
 | [src/README.md](src/README.md) | Reverse-engineering provenance: decompiled components, exact code sites |
 | [scripts/](scripts/) | Reproducible, sanitized tooling |
