@@ -117,6 +117,7 @@ sandbox do exactly their job. The "failure" to find a bypass is the security
 | [docs/en/RESEARCH_STATE.md](docs/en/RESEARCH_STATE.md) | The full findings catalogue: every path, code site and live test |
 | [docs/en/FIELD_LOG.md](docs/en/FIELD_LOG.md) | **The live sessions:** (I, 2 Dec) lead-by-lead on-device; (II, 6 Dec) API deep-dive, log-deobfuscation, and the honest re-audit of every doc-sourced assumption |
 | [docs/en/TEST_PLAN.md](docs/en/TEST_PLAN.md) | The on-device verification battery that the field log executes |
+| [docs/en/OPEN_QUESTIONS.md](docs/en/OPEN_QUESTIONS.md) | What's still open, blocked, or deliberately not attempted — with the why and what it would take |
 | [src/README.md](src/README.md) | Reverse-engineering provenance: decompiled components, exact code sites |
 | [scripts/](scripts/) | Reproducible, sanitized tooling |
 

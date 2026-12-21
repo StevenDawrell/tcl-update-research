@@ -3,6 +3,21 @@
 All notable changes to this investigation. Format based on
 [Keep a Changelog](https://keepachangelog.com/); dates are CET.
 
+## 2026-12-21 — Open-questions ledger (completeness)
+
+### Added
+- [docs/en/OPEN_QUESTIONS.md](docs/en/OPEN_QUESTIONS.md) ·
+  [docs/OFFENE_FRAGEN.md](docs/OFFENE_FRAGEN.md): the threads left open, blocked,
+  or deliberately not attempted after 6 Dec — each with what/why/what-it-would-take.
+  Covers GTS fetch-client reconstruction (open), the vendor test-override
+  (blocked), Frida (ruled out), the US/CN question (undetermined, not "no"),
+  service-PIN brute-force (declined on principle), and sourcing a signed A/B /
+  incremental package (open). Linked from both READMEs.
+
+### Status
+- Investigation documented end to end: what was done, what was confirmed live,
+  and now what remains untried and why. The repository is a complete record.
+
 ## 2026-12-06 — API deep-dive & honest re-audit
 
 ### Verified live (previously assumed from docs)

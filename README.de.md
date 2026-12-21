@@ -120,6 +120,7 @@ einen Bypass zu finden, ist die Sicherheit, die *gelingt*.
 | [docs/RECHERCHE_STAND.md](docs/RECHERCHE_STAND.md) | Der vollständige Befundkatalog: jeder Weg, jede Code-Stelle, jeder Live-Test |
 | [docs/FELDPROTOKOLL.md](docs/FELDPROTOKOLL.md) | **Die Live-Sitzungen:** (I, 2.12.) Spur für Spur am Gerät; (II, 6.12.) API-Tiefbohrung, Log-Deobfuskation und ehrliche Nachprüfung jeder aus der Doku übernommenen Annahme |
 | [docs/TESTPLAN.md](docs/TESTPLAN.md) | Die Geräte-Testbatterie, die das Feldprotokoll abarbeitet |
+| [docs/OFFENE_FRAGEN.md](docs/OFFENE_FRAGEN.md) | Was offen, blockiert oder bewusst nicht versucht ist — mit Begründung und was es bräuchte |
 | [src/README.md](src/README.md) | RE-Herkunft: dekompilierte Komponenten, exakte Code-Stellen |
 | [scripts/](scripts/) | Reproduzierbare, bereinigte Werkzeuge |
 
